@@ -15,10 +15,10 @@ metadata:
   name: kube-db-secret
 type: Opaque
 stringData:
-  MYSQL_ROOT_PASSWORD: "rootpassword-vaihda-tahan"
+  MYSQL_ROOT_PASSWORD: ""
   MYSQL_DATABASE: "kubeapp"
   MYSQL_USER: "kubeuser"
-  MYSQL_PASSWORD: "kubeuserpassword-vaihda-tahan"
+  MYSQL_PASSWORD: ""
 ---
 apiVersion: apps/v1
 kind: Deployment
